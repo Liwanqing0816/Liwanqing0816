@@ -1,27 +1,17 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Academic Profile — Public Policy, Public Administration, German Studies" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Academic Background — Public Policy, Public Administration, and German Studies" />
 </div>
 
-<p align="center">
+<p align="right">
   <a href="./README_CN.md">中文</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#education">Education</a>
 </p>
-
-## Academic Profile
-
-My academic background spans public policy, public administration, and German studies.
 
 ## Education
 
-| Institution | Qualification | Field |
-| --- | --- | --- |
-| **Xiamen University** | Master's degree | Public Policy |
-| **Jilin University** | Bachelor's degree | Public Administration |
-| **Jilin University** | Second-degree studies | German |
+Academic training across public policy, public administration, and German studies.
 
----
-
-<p align="center">
-  <sub>PUBLIC POLICY&nbsp;&nbsp;·&nbsp;&nbsp;PUBLIC ADMINISTRATION&nbsp;&nbsp;·&nbsp;&nbsp;GERMAN STUDIES</sub>
-</p>
+|  | Institution | Qualification & Field |
+|:--:|:--|:--|
+| **01** | **Xiamen University** | Master’s degree · Public Policy |
+| **02** | **Jilin University** | Bachelor’s degree · Public Administration |
+| **03** | **Jilin University** | Second-degree studies · German |
